@@ -10,6 +10,7 @@ This project demonstrates event-driven serverless architecture, automated data p
 
 ## AWS Architecture
 
+![AWS Architecture](AWS Architecture.png)
 The project follows an event-driven serverless architecture using Amazon S3, AWS Lambda, and Amazon SNS.
 
 ```mermaid
@@ -25,6 +26,8 @@ flowchart TD
 ```
 
 ## Project Workflow
+
+![Project workflow](Project Workflow.png)
 
 1. A cost data CSV file is uploaded to the Amazon S3 bucket.
 2. The S3 event notification automatically triggers the Lambda function when a new CSV file is created.
