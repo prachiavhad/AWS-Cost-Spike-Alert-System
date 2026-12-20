@@ -13,7 +13,6 @@ This project demonstrates event-driven serverless architecture, automated data p
 ![AWS Architecture](Screenshots/AWS%20Architecture.png) 
 
 The project follows an event-driven serverless architecture using Amazon S3, AWS Lambda, and Amazon SNS.
-
 ```mermaid
 flowchart TD
     A[Cost Data CSV File] --> B[Amazon S3 Bucket]
@@ -27,7 +26,6 @@ flowchart TD
 ```
 
 ## Project Workflow
-
 
 ![Project Workflow](Screenshots/Project%20Workflow.png)
 
@@ -125,37 +123,46 @@ Used Amazon CloudWatch Logs to monitor Lambda executions, review processing deta
 ### 1. Amazon S3 Bucket
 Shows the S3 bucket created to store cost data CSV files.
 
-![S3 Bucket](screenshots/01-s3-bucket.png)
+![S3 Bucket](Screenshots/01-s3-bucket.png)
+
 
 ### 2. CSV File Upload
 Shows the cost data CSV file uploaded to the S3 bucket.
 
-![CSV Upload](screenshots/02-csv-upload.png)
+![CSV Upload](Screenshots/02-csv-upload.png)
+
 
 ### 3. S3 Event Notification
 Shows the S3 event notification configuration connecting object creation events to the Lambda function.
 
-![S3 Event Notification](screenshots/03-s3-event-notification.png)
+![S3 Event Notification](Screenshots/03-s3-event-notification.png)
+
+
 
 ### 4. AWS Lambda Function
 Shows the configured Lambda function used for cost spike detection.
 
-![Lambda Function](screenshots/04-lambda-function.png)
+![Lambda Function](Screenshots/04-lambda-function.png)
+
 
 ### 5. Lambda Layer
 Shows the custom Lambda layer containing NumPy and Pandas dependencies.
 
-![Lambda Layer](screenshots/05-lambda-layer.png)
+![Lambda Layer](Screenshots/05-lambda-layer.png)
+
 
 ### 6. Successful Lambda Execution
 Shows the successful execution of the Lambda function.
 
-![Lambda Execution](screenshots/06-lambda-successful-execution.png)
+![Lambda Successful Execution](Screenshots/06-lambda-successful-execution.png)
+
 
 ### 7. SNS Email Subscription
 Shows the email subscription configured for the SNS topic.
 
-![SNS Subscription](screenshots/07-email-subscription.png)
+
+![Email Subscription](Screenshots/07-email-subscription.png)
+
 
 ### 8. Lambda Environment Variables
 Shows the environment variable configured to connect Lambda with the SNS topic.
@@ -166,12 +173,15 @@ Shows the environment variable configured to connect Lambda with the SNS topic.
 ### 9. IAM Permissions
 Shows the IAM permissions assigned to the Lambda execution role for S3 access and SNS publishing.
 
-![IAM Permissions](screenshots/09-iam-permissions.png)
+
+![IAM Permissions](Screenshots/09-iam-permissions.png)
+
 
 ### 10. Cost Spike Email Alert
 Shows the email notification received when the system detects an unusual cost increase.
 
 ![Cost Spike Email Alert](Screenshots/10-Cost%20spike%20email%20alert.png)
+
 
 
 ## Testing and Validation
