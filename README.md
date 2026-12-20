@@ -10,7 +10,8 @@ This project demonstrates event-driven serverless architecture, automated data p
 
 ## AWS Architecture
 
-![AWS Architecture](AWS Architecture.png)
+![AWS Architecture](Screenshots/AWS%20Architecture.png) 
+
 The project follows an event-driven serverless architecture using Amazon S3, AWS Lambda, and Amazon SNS.
 
 ```mermaid
@@ -27,7 +28,8 @@ flowchart TD
 
 ## Project Workflow
 
-![Project workflow](Project Workflow.png)
+
+![Project Workflow](Screenshots/Project%20Workflow.png)
 
 1. A cost data CSV file is uploaded to the Amazon S3 bucket.
 2. The S3 event notification automatically triggers the Lambda function when a new CSV file is created.
@@ -158,7 +160,8 @@ Shows the email subscription configured for the SNS topic.
 ### 8. Lambda Environment Variables
 Shows the environment variable configured to connect Lambda with the SNS topic.
 
-![Environment Variables](screenshots/08-lambda-environment-variables.png)
+![Lambda Environment Variables](Screenshots/08-Lambda%20environment%20variables.png)
+
 
 ### 9. IAM Permissions
 Shows the IAM permissions assigned to the Lambda execution role for S3 access and SNS publishing.
@@ -168,7 +171,8 @@ Shows the IAM permissions assigned to the Lambda execution role for S3 access an
 ### 10. Cost Spike Email Alert
 Shows the email notification received when the system detects an unusual cost increase.
 
-![Cost Spike Email Alert](screenshots/10-cost-spike-email-alert.png)
+![Cost Spike Email Alert](Screenshots/10-Cost%20spike%20email%20alert.png)
+
 
 ## Testing and Validation
 
@@ -192,9 +196,7 @@ During implementation, the following issues were encountered and resolved:
 - **SNS Publishing Permissions:** Added the required `sns:Publish` permission to the Lambda execution role.
 - **Automatic Triggering:** Configured and verified the S3 event notification to invoke Lambda automatically after CSV uploads.
 
-## Key Learnings
-
-Through this project, I gained hands-on experience with:
+## Through this project, I gained hands-on experience with:
 
 - Building event-driven serverless applications on AWS.
 - Configuring Amazon S3 event notifications.
@@ -204,8 +206,6 @@ Through this project, I gained hands-on experience with:
 - Implementing cost spike detection using statistical analysis.
 - Integrating AWS Lambda with Amazon SNS for email alerts.
 - Configuring IAM permissions and monitoring Lambda executions using CloudWatch.
-
-## Conclusion
 
 This project demonstrates how AWS serverless services can be integrated to automate cloud cost data analysis and generate email alerts when unusual cost increases are detected.
 
